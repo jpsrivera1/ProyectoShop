@@ -1,0 +1,14 @@
+{
+  "components\\ui\\CartModal.js -> ./CheckoutModal": {
+    "id": "components\\ui\\CartModal.js -> ./CheckoutModal",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_ui_CheckoutModal_js.js"
+    ]
+  },
+  "components\\ui\\CheckoutModal.js -> ./CheckoutForm": {
+    "id": "components\\ui\\CheckoutModal.js -> ./CheckoutForm",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_ui_CheckoutForm_js.js"
+    ]
+  }
+}
